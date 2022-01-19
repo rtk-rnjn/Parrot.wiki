@@ -1,5 +1,5 @@
-## Welcome to the Parrot wiki!
+# Welcome to the Parrot wiki!
 
-[About](https://github.com/rtk-rnjn/Parrot/wiki/About)
+## [About](https://github.com/rtk-rnjn/Parrot/wiki/About)
 
-[Getting Started](https://github.com/rtk-rnjn/Parrot/wiki/Getting-Started)
+## [Getting Started](https://github.com/rtk-rnjn/Parrot/wiki/Getting-Started)
