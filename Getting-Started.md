@@ -47,3 +47,6 @@ Moderator is Moderator. This setting is optional. Either give the permission to 
 To set mute role: `!p config modrole <ROLE>`
 
 Example: `!p config modrole @Moderator`
+
+### 4. Global Chat
+If you decide to connect your server to `#global-chat`. Just do `!p config gsetup`. If you get permission error, give the permission to bot and try again, else report it.
