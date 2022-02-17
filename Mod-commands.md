@@ -44,6 +44,153 @@ To remove role to the member of the server regardless of bot or human. Bot won't
 ## Ban
 To ban the member from the server. You can also ban those people who aren't in the server. The member you are banning must below you in regards of role position and permissions.
 
-**Syntax:** `ban <member> [days] [reason]`
+**Syntax:** `ban <Member> [Days] [Reason]`
 
 **Example:** `$ban @Ritik too annoying` | `$ban @Ritik 1 toxic`
+
+---
+
+## Unban
+To unban the user from the server.
+
+**Syntax:** `unban <Member> [Reason]`
+
+**Example:** `$unban Ritik#9230 he appealed` | `$unban 741614468546560092 they asked for it`
+
+---
+
+## Massban
+Similar to Ban command, but you can provide as many user. But must not exceed 10 users. All conditions for the Ban applies.
+
+**Syntax:** `massban [Members] [Reason]`
+
+**Example:** `$massban @Ritik @Krishna kissing in public`
+
+---
+
+## Tempban
+To ban member for a specific period of time. After that, the member will be unbanned. All conditions for the ban applies.
+
+**Syntax:** `tempban <Member> <Duration> [Reason]`
+
+**Example:** `$tempban @Ritik 1d for no reason`
+
+---
+
+## Softban
+Similar to Tempban but the duration is less than a second. Note you can not soft-ban members who aren't in the server. All conditions for the ban applies.
+
+**Syntax:** `softban <Member> [Reason]`
+
+**Example:** `$softban @Krishna cute`
+
+---
+
+## Kick
+To kick the member from the server. The member you are kicking must below you in regards of role position and permissions.
+
+**Syntax:** `kick <Member> [Reason]`
+
+**Example:** `$kick @Ritik`
+
+---
+
+## Masskick
+Similar to kick, but you can provide as many user. All conditions for the kick applies.
+
+**Syntax:** `masskick [Members] [Reason]`
+
+**Example:** `$masskick @Ritik @Krishna no dating in the server`
+
+---
+
+## Block
+To block the member from the channel. This mainly creates an overwrite of the target, denying the `SEND_MESSAGES` permission. The target you are blocking must be below you in regards of role position and permissions.
+
+**Syntax:** `block <Member> [Reason]`
+
+**Example:** `$block @Ritik spamming in general-chat`
+
+---
+
+## Unblock
+To unblock the member from the channel. This mainly neutralize the overwrite of the target, neutralizing the `SEND_MESSAGES` permissions. All condition for the unblock applies.
+
+**Syntax:** `unblock <Member> [Reason]`
+
+**Example:** `$unblock @Ritik appeal`
+
+---
+
+## Clone
+To create clone of the channel. Once the command is executed the previous channel will be deleted. If no channel is provided it will clone and delete the current channel.
+
+**Syntax:** `clone [Channel] [Reason]`
+
+**Example:** `$clone #spam too much spam` | `$clone`
+
+---
+
+## Lock
+To lock the channel. It could be any Channel (not thread). If no channel is provided it will lock the current channel. The bot creates overwrite in `@everyone` role, and deny `SEND_MESSAGES` permission.
+
+**Syntax:** `lock [Channel] [Reason]`
+
+**Example:** `$lock` | `$lock #general-chat raise of spam`
+
+---
+
+## Unlock
+To unlock the channel. It could be any Channel (not thread). If no channel is provided it will unlock the current channel. The bot neutralize the overwrite for `@everyone`, neutralize the `SEND_MESSAGES` permission.
+
+**Syntax:** `unlock [Channel] [Reason]`
+
+**Example:** `$unblock` | `$unblock #general-chat`
+
+---
+
+## Timeout
+To mute the member in the entire server. If no duration is provided the bot will add the `Muted` named role (role with no `SEND_MESSAGES` & `ADD_REACTIONS` permissions). Duration can not be more than 28 days (discord limitation). The target you are muting must be below you in regards of role position and permissions.
+
+
+> NOTE: Bot will be creating overwrite for the `Muted` role on any channel create
+
+**Syntax:** `timeout <Member> [Duration] [Reason]`
+
+**Example:** `$timeout @Ritik` | `$timeout @Ritik 10m get some rest`
+
+---
+
+## Unmute
+To unmute the member from the server, if member was previously on timeout or having `Muted` role. All conditions for the Timeout applies.
+
+**Syntax:** `unmute <Member> [Reason]`
+
+**Example:** `$unmute @Krishna` | `$unmute @Ritik appeal`
+
+---
+
+## Nick
+To change the nick of the member. The nickname can not exceed more than 32 characters. The target you are moderating must be below you in regards of role position and permissions.
+
+**Syntax:** `nick <Member> <Name>`
+
+**Example:** `$nick @gaygaygay Moderated Name`
+
+---
+
+## Slowmode
+To raise slow-mode in the channel. If no channel is provided it will raise the slow-mode in the current channel. Duration must be in seconds, and can not exceed `21600` and must be more than `0`.
+
+**Syntax:** `slomode <seconds> [Channel] [Reason]`
+
+**Example:** `$slowmode 5` | `$slowmode 120 #ads-channel`
+
+---
+
+## Clear
+To clean the message, this bulk deletes the message from the text-channel.
+
+**Syntax:** `clear [Amount] [--Flags]
+
+**Example:** `$purge 100 --attachment yes` | `$clear 20 --regex .*` | `$clear 25 --member @Ritik`
