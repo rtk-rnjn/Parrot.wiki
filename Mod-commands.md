@@ -194,3 +194,71 @@ To clean the message, this bulk deletes the message from the text-channel.
 **Syntax:** `clear [Amount] [--Flags]
 
 **Example:** `$purge 100 --attachment yes` | `$clear 20 --regex .*` | `$clear 25 --member @Ritik`
+
+---
+
+## Voice
+The voice commands consists of several sub-commands. Simply doing `voice` won't do anything rather invoke `help voice`. Sub commands for the command `voice` is documented and explained. You can only use the command if bot has proper permissions and as do you or having the moderator role.
+
+---
+
+#### 1. `voice mute`
+To voice mute the member of the server. It won't work if the member isn't in the Voice Channel or Stage Channel.
+
+**Syntax:** `voice mute <Member> [Reason]`
+
+**Example:** `$voice mute @Ritik`
+
+---
+
+#### 2. `voice unmute`
+To voice unmute the member of the server. It won't work if the member isn't in the Voice Channel or Stage Channel.
+
+**Syntax:** `voice unmute <Member> [Reason]`
+
+**Example:** `$voice unmute @Ritik`
+
+---
+
+#### 3. `voice deafen`
+To voice deafen the member of the server. It won't work if the member isn't in the Voice Channel or Stage Channel.
+
+**Syntax:** `voice deafen <Member> [Reason]`
+
+**Example:** `$voice deafen @Ritik`
+
+---
+
+#### 4. `voice undeafen`
+To voice undeafen the member of the server. It won't work if the member isn't in the Voice Channel or Stage Channel.
+
+**Syntax:** `voice undeafen <Member> [Reason]`
+
+**Example:** `$voice undeafen @Ritik`
+
+---
+
+#### 5. `voice kick`
+To disconnects the member from the voice-channel, if connected.
+
+**Syntax:** `voice kick <Member> [Reason]`
+
+**Example:** `$voice kick @Ritik`
+
+---
+
+#### 6. `voice ban`
+To restrict the member from joining the voice channel. Bot basically creates overwrite for the target, denying `CONNECT` permission.
+
+**Syntax:** `voice ban <Member> [Reason]`
+
+**Example:** `$voice ban @Ritik`
+
+---
+
+#### 7. `voice unban`
+To allow the member to join the voice channel. Bot basically removes the overwrite for the target, neutralizing the `CONNECT` permission.
+
+**Syntax:** `voice unban <Member> [Reason]`
+
+**Example:** `$voice unban @Ritik`
