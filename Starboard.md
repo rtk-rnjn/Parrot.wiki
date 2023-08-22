@@ -1,4 +1,4 @@
-## Parrot Bot Starboard Feature
+# Parrot Bot Starboard Feature
 
 ### What is a Starboard?
 
