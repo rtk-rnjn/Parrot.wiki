@@ -46,6 +46,7 @@ Automate responses, customize triggers, and create dynamic interactions in your 
 ## Dynamic Responses
 
 The responses are rendered by Jinja2, a secure Sandbox Environment. Meaning, the response can be like this. `Hi {{ message.author.mention }}`.
+
 `ar add Hi Hi {{ message.author.mention }}`
 
 ## There are 6 main variable:-
