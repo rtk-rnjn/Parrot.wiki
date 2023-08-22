@@ -1,10 +1,10 @@
-## Parrot Bot Suggestions Feature
+# Parrot Bot Suggestions Feature
 
-### What are Suggestions?
+## What are Suggestions?
 
 Suggestions in Parrot Bot provide a platform for community members to share ideas, proposals, and recommendations that can be collectively reviewed and voted upon. This feature fosters engagement, encourages feedback, and enables the community to shape the direction of the server.
 
-### Suggestion Commands
+## Suggestion Commands
 
 - **Make a Suggestion:** `suggest <suggestion>`
   - Share your idea or proposal using this command. Community members can view and vote on your suggestion. Note that misuse of this command may lead to moderator intervention.
@@ -18,7 +18,7 @@ Suggestions in Parrot Bot provide a platform for community members to share idea
 - **Mark Suggestion as Resolved:** `suggest resolved <message_id>`
   - Mark a suggestion as resolved. This action archives the thread and locks further interactions, indicating that the suggestion has been addressed.
 
-### Mod Actions
+## Mod Actions
 
 Moderators have the ability to perform the following actions:
 
@@ -31,12 +31,12 @@ Moderators have the ability to perform the following actions:
 - **Flag Suggestion via Reply:** `[COMMAND]>[REMARK]`
   - Mods can flag a suggestion by replying to the bot message with the flag and a remark. For example: `DENY > bad suggestion idea`
 
-### Configuration
+## Configuration
 
 - **Configure Suggestion Channel:** `config suggestchannel [channel]`
   - Set or remove the suggestion channel. If no channel is provided, the suggestion channel configuration will be removed.
 
-### Available Flags
+## Available Flags
 
 - INVALID / NOTVALIDATED / NOTVALID / NOT VALID
 - ABUSE / SPAM
