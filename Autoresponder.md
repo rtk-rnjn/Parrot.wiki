@@ -42,3 +42,19 @@ Automate responses and enhance server interactions using the Autoresponders feat
   - View the list of variables that can be used in autoresponder response messages.
 
 Automate responses, customize triggers, and create dynamic interactions in your server with Parrot Bot's Autoresponders feature.
+
+## Dynamic Responses
+
+The responses are rendered by Jinja2, a secure Sandbox Environment. Meaning, the response can be like this. `Hi {{ message.author.mention }}`.
+`ar add Hi Hi {{ message.author.mention }}`
+
+## There are 6 main variable:-
+
+- `message`
+- `guild`
+- `ctx`
+- `channel`
+- `bot`
+- `discord`
+
+You can find the attributes and methods in `Autoresponder Variables Docs` Section
