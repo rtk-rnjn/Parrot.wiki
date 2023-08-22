@@ -24,4 +24,7 @@ The TODOs feature in Parrot Bot offers a convenient way to manage and organize t
 - **Set TODO Deadline:** `todo settime <name> <deadline>`
   - Sets a deadline or timer for a TODO task. This command helps you prioritize tasks by establishing due dates.
 
+- **Show TODO:** `todo show <name>`
+  - Displays the details of a specific TODO task you created. This command provides a quick overview of the task's name, description, and other relevant information.
+
 Parrot Bot's TODOs feature empowers you to manage tasks efficiently, keep track of deadlines, and maintain an organized task list. Stay productive and focused with this versatile task management tool.
