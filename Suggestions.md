@@ -7,7 +7,7 @@ Suggestions in Parrot Bot provide a platform for community members to share idea
 ## Suggestion Commands
 
 - **Make a Suggestion:** `suggest <suggestion>`
-  - Share your idea or proposal using this command. Community members can view and vote on your suggestion. Note that misuse of this command may lead to moderator intervention.
+  - Share your idea or proposal using this command. Community members can view and vote on your suggestion. Note that sending messages in the suggestion channel will be considered as suggestions, and using the format `suggest <message_content>` subliminally triggers the suggestion command.
 
 - **Flag a Suggestion:** `suggest flag <message_id> <flag> [remark]`
   - Flag a suggestion for review, indicating concerns or issues with the content. Optionally, you can provide a remark for context. This action can be performed by server administrators.
