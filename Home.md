@@ -99,14 +99,6 @@ Stay tuned for even more features coming to Parrot Bot:
 
 - **NASA:** Retrieve information from NASA's resources for astronomy enthusiasts.
 
-## Getting Started
-
-Explore each category to dive into the details of individual features. Whether you're an administrator, moderator, coder, or community member, Parrot Bot offers a range of tools to enhance your Discord server and create a vibrant, engaging environment.
-
-Feel free to refer to the detailed documentation for each feature as you navigate and utilize Parrot Bot's capabilities. If you have any questions or need assistance, don't hesitate to reach out to our support team.
-
-Start exploring and enjoy the enhanced functionalities that Parrot Bot brings to your Discord server!
-
 ## Contributing to Documentation
 
 We invite you to contribute to the Parrot Bot documentation! If you're passionate about helping others make the most out of Parrot Bot's features or want to share your insights, you can contribute to improving this documentation. Whether it's correcting typos, adding examples, or suggesting clarifications, your contributions are valuable.
